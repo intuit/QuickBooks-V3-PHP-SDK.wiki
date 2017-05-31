@@ -9,6 +9,6 @@ Features/Bugs working progress:
 4) (feature) Making the Line available in Facade lists so creating lineItem is straightforward ---- In progress 
 
 Known Issue:
-PHP Version is matched with 5.6
-IPP URL is not used 
-Php2Xml is outdated and not matching composer pattern
+1) PHP Version is matched with 5.6
+2) IPP URL is not used 
+3) Php2Xml is outdated and not matching composer pattern
