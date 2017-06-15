@@ -8,8 +8,11 @@ Features/Bugs working progress:
 
 Complete List:
  Remove PECL OAuth extension requirements ---- Complete
+
  Fix the Bug that $error object from getLastError() will not be cleared when a new $dataService function is called ---- Complete
+
  Making the Line available in Facade lists so creating lineItem is straightforward --- Complete
+
  Fix the bug IPP URL is not used --- Complete
 
 Known Issue:
